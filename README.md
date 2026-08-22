@@ -45,7 +45,7 @@ Roles map to tiers: `plan`/`slow` = large, `default`/`task` = medium,
 ## Install
 
 ```bash
-omp plugin link .                       # or: omp plugin install omp-lane
+omp plugin link .                       # not published to npm; link the checkout
 ln -sf "$PWD/src/cli.ts" ~/.bun/bin/omp-lane
 omp-lane refresh                        # fetch live data, write config
 ```
