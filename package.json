@@ -1,0 +1,17 @@
+{
+  "name": "omp-lane",
+  "version": "0.1.0",
+  "description": "Policy-enforced model lanes for omp: $0-only and zero-data-retention routing over OpenRouter, with size tiers",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "omp-lane": "./src/cli.ts"
+  },
+  "omp": {
+    "extensions": ["./src/extension.ts"]
+  },
+  "devDependencies": {
+    "@oh-my-pi/pi-coding-agent": "^17.4.2",
+    "@types/bun": "^1.4.0"
+  }
+}
