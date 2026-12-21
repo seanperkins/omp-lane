@@ -1,12 +1,26 @@
+<div align="center">
+
 # omp-lane
 
-Policy-enforced model lanes for [omp](https://github.com/can1357/oh-my-pi): route a session
-through **$0-only** or **zero-data-retention** models, per project, with size tiers.
+**Policy-enforced model lanes for [omp](https://github.com/can1357/oh-my-pi): fail-closed `$0-only` and zero-data-retention routing over OpenRouter with automatic size tiers.**
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f?style=for-the-badge)](LICENSE)
+![OMP Plugin](https://img.shields.io/badge/OMP-Plugin-131e24?style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=for-the-badge&logo=typescript&logoColor=white)
+![OpenRouter ZDR](https://img.shields.io/badge/OpenRouter-ZDR_%2F_%240-2dd4bf?style=for-the-badge&logoColor=111)
+
+<img src="docs/hero.png" width="840" alt="omp-lane policy lanes (free, free-zdr, zdr) with verified router-level 404 fail-closed enforcement">
+
+</div>
 
 The guarantee is not a convention. Every request carries OpenRouter
 [provider-routing preferences](https://openrouter.ai/docs/guides/routing/provider-selection),
 so a request that cannot satisfy the lane **fails at the router** instead of quietly
 falling back to a model that logs your prompts or bills your card.
+
+<div align="center">
+  <img src="docs/enforcement.png" width="840" alt="omp-lane request-time enforcement pipeline, live OpenRouter feeds, size tiers, and local engine fallback">
+</div>
 
 ## Lanes
 
