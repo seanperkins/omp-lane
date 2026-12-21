@@ -4,7 +4,7 @@ slug: omp-lane
 title: "omp-lane"
 tagline: "Policy-enforced $0-only and zero-data-retention model lanes for omp over OpenRouter."
 why: "Keeping an AI coding session strictly free or strictly zero-data-retention is easy to violate by accident when switching models. omp-lane enforces OpenRouter provider-routing policies per project with automatic small, medium, and large size tiers."
-kind: tool
+kind: dev
 tags: ["cli", "ai-agents", "openrouter"]
 launched: 2026-08-22
 links:
